@@ -29,7 +29,6 @@ X-Gw-Timestamp:{{Timestamp}}
 #### 3.2使用Pre-request Script脚本实现签名功能
 在Pre-request Script区域，请复制粘贴下面提供的代码到文本框当中
 ![postman-prescripts](https://github.com/mangotomato/uploads/blob/master/postman-prescript.png)
-
 ```
 var appKey = "xxx";
 var appSecret = "default";
