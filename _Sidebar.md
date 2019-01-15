@@ -7,4 +7,4 @@
   * [通过Postman调试请求签名](https://github.com/mangotomato/guardian/wiki/通过Postman调试请求签名)
 
 * 部署
-  * [部署](https://github.com/mangotomato/guardian/wiki/部署)
+  * [集群容错](https://github.com/mangotomato/guardian/wiki/集群容错)
