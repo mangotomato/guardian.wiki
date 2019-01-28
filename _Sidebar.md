@@ -8,6 +8,7 @@
 * User Guide（API调用）
   * [请求签名说明文档](https://github.com/mangotomato/guardian/wiki/请求签名说明文档)
   * [通过Postman调试请求签名](https://github.com/mangotomato/guardian/wiki/通过Postman调试请求签名)
+* User Guide（API开放）
 
 * Deploy (生产部署最佳实践）
   * [集群容错(HA)](https://github.com/mangotomato/guardian/wiki/集群容错(HA))
