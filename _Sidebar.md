@@ -4,7 +4,7 @@
   * [OpenID-Connect认证](https://github.com/mangotomato/guardian/wiki/OpenID-Connect认证)
   * [防重放](https://github.com/mangotomato/guardian/wiki/防重放)
   * [流控](https://github.com/mangotomato/guardian/wiki/流控)
-  * [upstream_health_check](https://github.com/mangotomato/guardian/wiki/upstream_health_check)
+  * [上游服务健康检查](https://github.com/mangotomato/guardian/wiki/上游服务健康检查)
 * User Guide（API调用）
   * [请求签名说明文档](https://github.com/mangotomato/guardian/wiki/请求签名说明文档)
   * [通过Postman调试请求签名](https://github.com/mangotomato/guardian/wiki/通过Postman调试请求签名)
