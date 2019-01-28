@@ -1,6 +1,7 @@
 * 文档
   * [Guardian介绍](https://github.com/mangotomato/guardian/wiki/Guardian介绍)
   * [AppKey认证](https://github.com/mangotomato/guardian/wiki/AppKey认证)
+  * [OpenID-Connect认证](https://github.com/mangotomato/guardian/wiki/OpenID-Connect认证)
   * [防重放](https://github.com/mangotomato/guardian/wiki/防重放)
   * [流控](https://github.com/mangotomato/guardian/wiki/流控)
   * [upstream_health_check](https://github.com/mangotomato/guardian/wiki/upstream_health_check)
