@@ -6,3 +6,6 @@
 API网关的签名机制详细可以参考[请求签名说明文档](https://github.com/mangotomato/guardian/wiki/%E8%AF%B7%E6%B1%82%E7%AD%BE%E5%90%8D%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3)。
 
 ### 3. 使用JSR223 Sampler实现签名算法
+
+### 3.1 准备
+1、将[crypto-js-3.1.9-1.min.js](https://github.com/mangotomato/uploads/blob/master/crypto-js-3.1.9-1.min.js)放入到jmeter/bin目录下
