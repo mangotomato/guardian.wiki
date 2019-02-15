@@ -32,12 +32,9 @@ var request = {
   url: "192.168.2.206/gcpay/option"
 }; // define pm
 
-var pm = {
-  globals: {}
-};
-var md5 = calcMd5(); //var date = new Date().toString();
+var md5 = calcMd5();
 
-var date = "";
+var date = new Date().toString();
 var nonce = createUuid();
 var millis = Date.now();
 var textToSign = "";
@@ -67,13 +64,7 @@ textToSign += urlToSign();
 
 var hash = CryptoJS.HmacSHA256(textToSign, appSecret);
 var signature = hash.toString(CryptoJS.enc.Base64);
-pm.globals['AppKey'] = appKey;
-pm.globals['Md5'] = md5;
-pm.globals["Date"] = date;
-pm.globals["Signature"] = signature;
-pm.globals["SignatureHeaders"] = signatureHeaders;
-pm.globals["Nonce"] = nonce;
-pm.globals["Timestamp"] = millis;
+
 vars.put("AppKey", appKey);
 vars.put("Md5", md5);
 vars.put("Date", date);
